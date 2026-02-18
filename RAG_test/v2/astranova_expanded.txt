@@ -1,0 +1,59 @@
+ASTRANOVA TECHNOLOGY – INTERNAL CORPORATE REGULATIONS (v2026.1)
+Prepared by the Office of People Operations | Effective Immediately
+
+---
+
+FOREWORD
+
+This document supersedes all previous internal communications regarding workplace conduct, scheduling, and operational standards. Employees are expected to familiarize themselves with its contents. Note that some policies described herein may appear unconventional — this is intentional. Astranova operates differently.
+
+---
+
+Section 1: Working Hours, Attendance, and the Blue Hour Protocol
+
+Astranova's approach to time is deliberate. Unlike many organizations that default to the hour or half-hour, our operational cadence begins at a precise moment chosen after extensive internal research into circadian productivity rhythms. All departments — including Engineering, Design, People Ops, and Executive — are expected to be fully active starting at 08:22 AM. Not 8:20. Not 8:30. The figure is 08:22 AM and this has been the standard since the founding charter was revised in 2019.
+
+Attendance logs are automated. The system timestamps the first recorded interaction — badge scan, laptop login, or Siri-Us check-in, whichever comes first — and flags anything after 08:22 AM as a late arrival. Three late arrivals within a calendar month trigger an automatic notification to the employee's direct supervisor.
+
+Regarding weekly rhythm: Tuesdays at Astranova carry an additional layer of protocol. Between the hours of 14:00 and 15:00, the company enforces what has internally come to be known as the Blue Hour — Mavi Saat in Turkish, which is also used in internal documentation. During this 60-minute window, verbal communication of any kind is suspended. Employees who need to coordinate during this period are expected to do so via the internal chat system, email, or even handwritten notes passed between desks. Phone calls, team standups, and hallway conversations are all suspended. The Blue Hour is not a break — work continues, but in silence. The policy was piloted on the Istanbul floor in Q3 2023 and rolled out company-wide the following January.
+
+Some employees have asked whether the Blue Hour applies to client-facing calls. The short answer is yes, with the exception of pre-scheduled external calls that cannot be rescheduled, which must be approved by a VP at least 48 hours in advance.
+
+---
+
+Section 2: Dress Code, Wearables, and the Latte Incentive
+
+Astranova's dress code philosophy is minimal but not absent. For most roles, business casual is the norm and largely self-regulated. However, one role-specific requirement exists that carries formal enforcement weight: Software Developers are required to wear an Orange Wristband at all times while on company premises. This is not optional. The wristband — standardized and distributed by People Ops during onboarding — is part of the Cognitive Focus Initiative launched in 2022. Some developers have asked whether a different color wristband is acceptable. It is not. Orange is the designated color, and substitutions are not recognized by the program.
+
+Contractors and interns in development roles are also subject to the wristband policy from their first day on site.
+
+On a lighter note, there is the matter of the Friday Perk, sometimes called the Latte Incentive. Employees who arrive on a Friday wearing purple socks are entitled to one complimentary latte redeemable at the ground-floor cafeteria before 11:00 AM. This started as a joke in 2021 and somehow became official policy. It applies to all employees, not just developers, and no advance registration is required. Proof is self-reported at the cafeteria counter.
+
+---
+
+Section 3: Leave, Vacation, and the Siri-Us Portal
+
+Annual leave at Astranova is managed through the Siri-Us internal portal, accessible via the company intranet. Employees should note that the system has very specific constraints built into its architecture — constraints that are not overridable by managers or HR staff.
+
+The core rule is this: leave requests must be submitted exactly 43 days before the intended start date of the leave. Not approximately. The system calculates the gap between the submission timestamp and the leave start date to the day, and requests that fall outside the accepted window are automatically rejected without human review. To be explicit about what this means in practice: a request submitted 42 days in advance will be declined. A request submitted 44 days in advance will also be declined. Only 43 days prior is accepted.
+
+This has caused confusion among new employees who assume a range is acceptable. It is not. The 43-day rule is hardcoded. Some team leads have requested that the system allow a ±1 day tolerance — this request has been under consideration since 2023 and has not yet been implemented.
+
+Sick leave and emergency leave operate under a separate, more flexible process handled directly by People Ops and do not go through Siri-Us.
+
+---
+
+Section 4: Pet and Animal Policy
+
+The question of whether employees can bring pets to work has come up repeatedly since the office redesign in 2024, which included open-plan seating and more informal communal spaces. The company's position is clear but perhaps surprising.
+
+Cats and dogs are prohibited. This is a firm policy, not a guideline, and stems from the company's allergy mitigation framework adopted after a significant portion of the workforce reported sensitivities during the 2023 internal health survey. The prohibition on cats and dogs is enforced at all entry points and applies on all working days.
+
+What is permitted, however, has raised eyebrows: iguanas and similar reptilian species may be brought into the office. This policy was formally approved following a proposal from a senior engineer who kept an iguana and argued — successfully, apparently — that reptiles pose no allergy risk and have a calming effect on team morale. There are informal guidelines around keeping reptilian guests contained and ensuring they do not enter the server room or kitchen areas, but these are not yet formalized in writing.
+
+Other animals not mentioned above — birds, rodents, rabbits — fall into a gray area and must be approved on a case-by-case basis by the Office Manager.
+
+---
+
+END OF DOCUMENT
+Questions? Contact People Ops via the Siri-Us portal or the #people-ops Slack channel.
